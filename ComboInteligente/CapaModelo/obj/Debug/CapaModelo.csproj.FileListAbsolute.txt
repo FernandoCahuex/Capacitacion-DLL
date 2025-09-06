@@ -1,0 +1,6 @@
+C:\Users\cahue\OneDrive\Escritorio\ComboInteligente\CapaModelo\bin\Debug\CapaModelo.dll
+C:\Users\cahue\OneDrive\Escritorio\ComboInteligente\CapaModelo\bin\Debug\CapaModelo.pdb
+C:\Users\cahue\OneDrive\Escritorio\ComboInteligente\CapaModelo\obj\Debug\CapaModelo.csproj.AssemblyReference.cache
+C:\Users\cahue\OneDrive\Escritorio\ComboInteligente\CapaModelo\obj\Debug\CapaModelo.csproj.CoreCompileInputs.cache
+C:\Users\cahue\OneDrive\Escritorio\ComboInteligente\CapaModelo\obj\Debug\CapaModelo.dll
+C:\Users\cahue\OneDrive\Escritorio\ComboInteligente\CapaModelo\obj\Debug\CapaModelo.pdb
